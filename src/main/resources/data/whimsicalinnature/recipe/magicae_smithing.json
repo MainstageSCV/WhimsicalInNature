@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "minecraft:writable_book",
+  "addition": "whimsicalinnature:astral_aberrant",
+  "result": {
+    "id": "whimsicalinnature:magicae_book"
+  }
+}

@@ -23,7 +23,7 @@
 			"net.mainstage.whimsicalinnature.WhimsicalInNatureClient"
 		],
 		"fabric-datagen": [
-			"net.mainstage.whimsicalinnature.WhimsicalInNatureDataGenerator"
+			"net.mainstage.whimsicalinnature.datagen.WhimsicalInNatureDataGenerator"
 		]
 	},
 	"mixins": [
