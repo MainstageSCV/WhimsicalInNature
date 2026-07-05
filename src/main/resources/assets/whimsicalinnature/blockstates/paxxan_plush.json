@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "whimsicalinnature:block/paxxan_plush",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "whimsicalinnature:block/paxxan_plush"
+    },
+    "facing=south": {
+      "model": "whimsicalinnature:block/paxxan_plush",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "whimsicalinnature:block/paxxan_plush",
+      "y": 270
+    }
+  }
+}

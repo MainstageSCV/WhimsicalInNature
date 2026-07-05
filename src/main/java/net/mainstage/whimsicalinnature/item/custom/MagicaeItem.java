@@ -10,4 +10,8 @@ public class MagicaeItem extends Item {
         super(properties);
     }
 
+    @Override
+    public int getDefaultMaxStackSize() {
+        return 1;
+    }
 }

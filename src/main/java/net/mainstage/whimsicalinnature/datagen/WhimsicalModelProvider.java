@@ -15,15 +15,12 @@ public class WhimsicalModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {
-        blockStateModelGenerator.createTrivialCube(WhimsicalBlocks.ABERRANT_BRICKS);
-        blockStateModelGenerator.createTrivialCube(WhimsicalBlocks.RAW_ABERRANT);
 
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerator) {
-        itemModelGenerator.generateFlatItem(WhimsicalItems.ABERRANT_CHUNK, ModelTemplates.FLAT_ITEM);
-        itemModelGenerator.generateFlatItem(WhimsicalItems.ASTRAL_ABERRANT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(WhimsicalItems.GLIMMERING_FLINT, ModelTemplates.FLAT_ITEM);
 
     }
 
