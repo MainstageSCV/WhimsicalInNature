@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "whimsicalinnature",
+	"version": "${version}",
+	"name": "Whimsical In Nature",
+	"description": "A mod for Portrait SMP",
+	"authors": [
+		"Mainstage",
+		"paxxan"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/whimsicalinnature/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.mainstage.whimsicalinnature.WhimsicalInNature"
+		],
+		"client": [
+			"net.mainstage.whimsicalinnature.WhimsicalInNatureClient"
+		],
+		"fabric-datagen": [
+			"net.mainstage.whimsicalinnature.WhimsicalInNatureDataGenerator"
+		]
+	},
+	"mixins": [
+		"whimsicalinnature.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
