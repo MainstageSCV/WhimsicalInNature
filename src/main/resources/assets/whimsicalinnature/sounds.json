@@ -1,0 +1,26 @@
+{
+  "paxxan_plush_splat": {
+    "subtitle": "subtitles.whimsicalinnature.paxxan_plush_splat",
+    "sounds": [
+      "whimsicalinnature:paxxan_plush_splat"
+    ]
+  },
+  "paxxan_plush_scream": {
+    "subtitle": "subtitles.whimsicalinnature.paxxan_plush_scream",
+    "sounds": [
+      "whimsicalinnature:paxxan_plush_scream"
+    ]
+  },
+  "main_plush_error": {
+    "subtitle": "subtitles.whimsicalinnature.main_plush_error",
+    "sounds": [
+      "whimsicalinnature:main_plush_error"
+    ]
+  },
+  "main_plush_scream": {
+    "subtitle": "subtitles.whimsicalinnature.main_plush_scream",
+    "sounds": [
+      "whimsicalinnature:main_plush_scream"
+    ]
+  }
+}

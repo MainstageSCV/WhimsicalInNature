@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "whimsicalinnature:block/infected_leaves"
+  }
+}

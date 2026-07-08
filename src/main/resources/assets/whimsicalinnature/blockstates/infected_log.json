@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "whimsicalinnature:block/infected_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "whimsicalinnature:block/infected_log"
+    },
+    "axis=z": {
+      "model": "whimsicalinnature:block/infected_log",
+      "x": 90
+    }
+  }
+}

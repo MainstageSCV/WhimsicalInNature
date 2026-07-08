@@ -45,7 +45,9 @@ public class WhimsicalItems {
 
                 output.accept(WhimsicalBlocks.RAW_ABERRANT);
                 output.accept(WhimsicalBlocks.ABERRANT_BRICKS);
+                output.accept(WhimsicalBlocks.INFECTED_LOG);
                 output.accept(WhimsicalBlocks.PAXXAN_PLUSH);
+                output.accept(WhimsicalBlocks.MAINSTAGE_PLUSH);
             }).build();
 
 

@@ -1,19 +1,82 @@
 {
   "variants": {
-    "facing=east": {
+    "facing=east": [{
+        "model": "whimsicalinnature:block/paxxan_plush",
+        "y": 90,
+        "weight": 50
+      },
+      {
+        "model": "whimsicalinnature:block/bronze_paxxan_plush",
+        "y": 90,
+        "weight": 15
+      },
+      {
+        "model": "whimsicalinnature:block/silver_paxxan_plush",
+        "y": 90,
+        "weight": 5
+      },
+      {
+        "model": "whimsicalinnature:block/golden_paxxan_plush",
+        "y": 90,
+        "weight": 1
+      }
+    ],
+    "facing=north": [{
       "model": "whimsicalinnature:block/paxxan_plush",
-      "y": 90
+      "weight": 50
     },
-    "facing=north": {
-      "model": "whimsicalinnature:block/paxxan_plush"
-    },
-    "facing=south": {
+      {
+        "model": "whimsicalinnature:block/bronze_paxxan_plush",
+        "weight": 15
+      },
+      {
+        "model": "whimsicalinnature:block/silver_paxxan_plush",
+        "weight": 5
+      },
+      {
+        "model": "whimsicalinnature:block/golden_paxxan_plush",
+        "weight": 1
+      }
+    ],
+    "facing=south": [{
+        "model": "whimsicalinnature:block/paxxan_plush",
+        "y": 180,
+        "weight": 50
+      },
+      {
+        "model": "whimsicalinnature:block/bronze_paxxan_plush",
+        "y": 180,
+        "weight": 15
+      },
+      {
+        "model": "whimsicalinnature:block/silver_paxxan_plush",
+        "y": 180,
+        "weight": 5
+      },
+      {
+        "model": "whimsicalinnature:block/golden_paxxan_plush",
+        "y": 180,
+        "weight": 1
+      }],
+    "facing=west": [{
       "model": "whimsicalinnature:block/paxxan_plush",
-      "y": 180
+      "y": 270,
+      "weight": 50
     },
-    "facing=west": {
-      "model": "whimsicalinnature:block/paxxan_plush",
-      "y": 270
-    }
+      {
+        "model": "whimsicalinnature:block/bronze_paxxan_plush",
+        "y": 270,
+        "weight": 15
+      },
+      {
+        "model": "whimsicalinnature:block/silver_paxxan_plush",
+        "y": 270,
+        "weight": 5
+      },
+      {
+        "model": "whimsicalinnature:block/golden_paxxan_plush",
+        "y": 270,
+        "weight": 1
+      }]
   }
 }

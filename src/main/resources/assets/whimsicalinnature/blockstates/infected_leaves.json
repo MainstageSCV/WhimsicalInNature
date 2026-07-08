@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "":  [
+      {"model": "whimsicalinnature:block/infected_leaves"},
+      {"model": "whimsicalinnature:block/infected_leaves_blank"}
+    ]
+
+  }
+}

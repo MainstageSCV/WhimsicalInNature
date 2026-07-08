@@ -39,7 +39,7 @@ public class GlimmeringFlintItem extends Item {
         BlockPos relativePos = pos.relative(context.getClickedFace());
         if (BaseFireBlock.canBePlacedAt(level, relativePos, context.getHorizontalDirection())) {
             level.playSound(player, relativePos, SoundEvents.FLINTANDSTEEL_USE, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.4F + 0.8F);
-            BlockState fireState = WhimsicalBlocks.PAXXAN_PLUSH.defaultBlockState();
+            BlockState fireState = WhimsicalBlocks.SPECTRAL_FIRE.defaultBlockState();
             level.setBlock(relativePos, fireState, 11);
             level.gameEvent(player, GameEvent.BLOCK_PLACE, pos);
             ItemStack itemStack = context.getItemInHand();

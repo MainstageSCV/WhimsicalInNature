@@ -7,6 +7,8 @@ import net.mainstage.whimsicalinnature.item.WhimsicalItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.data.models.model.TexturedModel;
+import net.minecraft.world.level.block.Blocks;
 
 public class WhimsicalModelProvider extends FabricModelProvider {
     public WhimsicalModelProvider(FabricPackOutput output) {
@@ -15,7 +17,8 @@ public class WhimsicalModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {
-
+        blockStateModelGenerator.createTrivialBlock(WhimsicalBlocks.INFECTED_LOG, TexturedModel.COLUMN);
+        blockStateModelGenerator.createTrivialBlock(WhimsicalBlocks.INFECTED_LEAVES, TexturedModel.LEAVES);
     }
 
     @Override
@@ -23,6 +26,7 @@ public class WhimsicalModelProvider extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(WhimsicalItems.GLIMMERING_FLINT, ModelTemplates.FLAT_ITEM);
 
     }
+
 
     @Override
     public String getName() {

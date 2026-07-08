@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "whimsicalinnature:block/infected_log_end",
+    "side": "whimsicalinnature:block/infected_log_side"
+  }
+}

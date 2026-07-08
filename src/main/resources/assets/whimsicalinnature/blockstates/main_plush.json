@@ -1,0 +1,44 @@
+{
+  "variants": {
+    "facing=east": [{
+        "model": "whimsicalinnature:block/main_plush",
+        "y": 90,
+        "weight": 49
+      },
+      {
+        "model": "whimsicalinnature:block/main_plush",
+        "y": 90,
+        "weight": 1
+      }
+    ],
+    "facing=north": [{
+      "model": "whimsicalinnature:block/main_plush",
+      "weight": 49
+    },
+      {
+        "model": "whimsicalinnature:block/main_plush",
+        "weight": 1
+      }
+    ],
+    "facing=south": [{
+      "model": "whimsicalinnature:block/main_plush",
+      "y": 180,
+      "weight": 49
+    },
+      {
+        "model": "whimsicalinnature:block/main_plush",
+        "y": 180,
+        "weight": 1
+      }],
+    "facing=west": [{
+      "model": "whimsicalinnature:block/main_plush",
+      "y": 270,
+      "weight": 49
+    },
+      {
+        "model": "whimsicalinnature:block/main_plush",
+        "y": 270,
+        "weight": 1
+      }]
+  }
+}

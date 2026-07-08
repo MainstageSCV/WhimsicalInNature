@@ -1,0 +1,14 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "whimsicalinnature:block/spectral_fire0"
+        },
+        {
+          "model": "whimsicalinnature:block/spectral_fire1"
+        }
+      ]
+    }
+  ]
+}
