@@ -1,9 +1,9 @@
 package net.mainstage.whimsicalinnature.block;
 
 import net.mainstage.whimsicalinnature.WhimsicalInNature;
-import net.mainstage.whimsicalinnature.block.custom.MainstagePlushBlock;
-import net.mainstage.whimsicalinnature.block.custom.PaxxanPlushBlock;
-import net.mainstage.whimsicalinnature.block.custom.SpectralFireBlock;
+import net.mainstage.whimsicalinnature.block.custom.*;
+import net.mainstage.whimsicalinnature.features.InfectedSaplingGenerator;
+import net.mainstage.whimsicalinnature.particle.WhimsicalParticles;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -13,6 +13,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.BlockCollisions;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -41,11 +42,22 @@ public class WhimsicalBlocks {
                     .requiresCorrectToolForDrops().sound(SoundType.NETHER_WOOD)));
 
     public static final Block INFECTED_LEAVES = registerBlock("infected_leaves",
-            properties -> new TintedParticleLeavesBlock(0.01F, properties.mapColor(MapColor.COLOR_BLUE).sound(SoundType.LEAF_LITTER).strength(0.2f).randomTicks().noOcclusion().isSuffocating(Blocks::never).isViewBlocking(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor(Blocks::never)));
+            properties -> new UntintedParticleLeavesBlock(0.02F, WhimsicalParticles.INFECTED_LEAVES, properties.mapColor(MapColor.COLOR_BLUE).sound(SoundType.LEAF_LITTER).strength(0.2f).randomTicks().noOcclusion().isSuffocating(Blocks::never).isViewBlocking(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor(Blocks::never)));
 
     public static final Block SPECTRAL_FIRE = registerBlock("spectral_fire",
             properties -> new SpectralFireBlock(properties.replaceable().noCollision().instabreak().lightLevel((statex) -> 15).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY), 10f));
 
+    public static final Block INFECTED_VINES = registerBlock("infected_vines",
+            properties -> new InfectedVinesBlock(properties.randomTicks().noCollision().randomTicks().instabreak().sound(SoundType.WEEPING_VINES).pushReaction(PushReaction.DESTROY)));
+
+    public static final Block INFECTED_VINES_PLANT = registerBlock("infected_vines_plant",
+            properties -> new InfectedVinesPlantBlock(properties.randomTicks().noCollision().randomTicks().instabreak().sound(SoundType.WEEPING_VINES).pushReaction(PushReaction.DESTROY)));
+
+    public static final Block INFECTED_BLOSSOM = registerBlock("infected_blossom",
+            properties -> new InfectedBlossomBlock(properties.mapColor(MapColor.COLOR_CYAN).instabreak().noCollision().lightLevel((statex) -> 2).sound(SoundType.SPORE_BLOSSOM).pushReaction(PushReaction.DESTROY)));
+
+    public static final Block INFECTED_SAPLING = registerBlock("infected_sapling",
+            properties -> new SaplingBlock(InfectedSaplingGenerator.INFECTED, properties.noCollision().randomTicks().instabreak().pushReaction(PushReaction.DESTROY).sound(SoundType.CHERRY_SAPLING)));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, WhimsicalInNature.id(name))));

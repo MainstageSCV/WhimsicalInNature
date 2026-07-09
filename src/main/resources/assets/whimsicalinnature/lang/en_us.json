@@ -6,7 +6,12 @@
 
   "block.whimsicalinnature.aberrant_bricks": "Aberrant Bricks",
   "block.whimsicalinnature.raw_aberrant": "Raw Aberrant",
+  "block.whimsicalinnature.infected_log": "Infected Log",
+  "block.whimsicalinnature.infected_leaves": "Infected Leaves",
   "block.whimsicalinnature.paxxan_plush": "Paxxan Plush",
+  "block.whimsicalinnature.main_plush": "Mainstage Plush",
 
-  "creativeTab.whimsicalinnature": "Whimsical in Nature"
+  "creativeTab.whimsicalinnature": "Whimsical in Nature",
+  "painting.whimsicalinnature.mainstage_baby.title": "Mainstage Ash Baby",
+  "painting.whimsicalinnature.mainstage_baby.author": "paxxan"
 }

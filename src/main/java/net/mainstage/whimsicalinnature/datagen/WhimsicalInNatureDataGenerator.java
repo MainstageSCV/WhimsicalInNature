@@ -15,11 +15,14 @@ public class WhimsicalInNatureDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(WhimsicalModelProvider::new);
 		pack.addProvider(WhimsicalRecipeProvider::new);
 		pack.addProvider(WhimsicalWorldgenProvider::new);
+		pack.addProvider(WhimsicalRegistryDataProvider::new);
+		pack.addProvider(WhimsicalLootTableProvider::new);
 	}
 
 	@Override
 	public void buildRegistry(RegistrySetBuilder registryBuilder) {
 		registryBuilder.add(Registries.CONFIGURED_FEATURE, WhimsicalWorldConfiguredFeatures::configure);
 		registryBuilder.add(Registries.PLACED_FEATURE, WhimsicalWorldPlacedFeatures::configure);
+		registryBuilder.add(Registries.PAINTING_VARIANT, WhimsicalPaintings::bootstrap);
 	}
 }

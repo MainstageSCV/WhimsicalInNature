@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "whimsicalinnature:block/infected_vines_plant"
+  }
+}

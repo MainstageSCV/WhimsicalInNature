@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "plushies",
+  "key": {
+    "a": "whimsicalinnature:astral_aberrant",
+    "w": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "www",
+    "waw",
+    "www"
+  ],
+  "result": {
+    "id": "whimsicalinnature:main_plush"
+  }
+}

@@ -3,6 +3,8 @@ package net.mainstage.whimsicalinnature.features;
 import com.mojang.serialization.MapCodec;
 import net.mainstage.whimsicalinnature.WhimsicalInNature;
 import net.mainstage.whimsicalinnature.block.WhimsicalBlocks;
+import net.mainstage.whimsicalinnature.worldgen.InfectedBlossomDecorator;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
@@ -20,6 +22,10 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 import net.minecraft.world.level.levelgen.feature.trunkplacers.BendingTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.CherryTrunkPlacer;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class WhimsicalWorldConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> INFECTED_TREE_CONFIGURED_KEY =
             ResourceKey.create(
@@ -34,7 +40,7 @@ public class WhimsicalWorldConfiguredFeatures {
                 BlockStateProvider.simple(WhimsicalBlocks.INFECTED_LEAVES),
                 new CherryFoliagePlacer(UniformInt.of(4, 5), ConstantInt.of( 2), UniformInt.of(5, 6), 0.15f, 0.05f, 0.9f, 0.75f),
                 new TwoLayersFeatureSize(0, 0, 0)
-        ).build();
+        ).decorators(Collections.singletonList(new InfectedBlossomDecorator(0.1f, 1, 1, 1, new ArrayList<Direction>(Direction.allShuffled(RandomSource.create()))))).build();
         context.register(INFECTED_TREE_CONFIGURED_KEY, new ConfiguredFeature<>(Feature.TREE, infectedTree));
     }
 }

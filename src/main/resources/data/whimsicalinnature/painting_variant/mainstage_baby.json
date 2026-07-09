@@ -1,0 +1,13 @@
+{
+  "asset_id": "whimsicalinnature:mainstage_baby",
+  "author": {
+    "color": "gray",
+    "translate": "painting.whimsicalinnature.mainstage_baby.author"
+  },
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.whimsicalinnature.mainstage_baby.title"
+  },
+  "width": 2
+}

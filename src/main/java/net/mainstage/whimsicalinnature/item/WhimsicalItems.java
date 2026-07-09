@@ -3,6 +3,7 @@ package net.mainstage.whimsicalinnature.item;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.mainstage.whimsicalinnature.WhimsicalInNature;
 import net.mainstage.whimsicalinnature.block.WhimsicalBlocks;
+import net.mainstage.whimsicalinnature.datagen.WhimsicalPaintings;
 import net.mainstage.whimsicalinnature.item.custom.GlimmeringFlintItem;
 import net.mainstage.whimsicalinnature.item.custom.MagicaeItem;
 import net.minecraft.core.Registry;
@@ -45,7 +46,13 @@ public class WhimsicalItems {
 
                 output.accept(WhimsicalBlocks.RAW_ABERRANT);
                 output.accept(WhimsicalBlocks.ABERRANT_BRICKS);
+
+                output.accept(WhimsicalBlocks.INFECTED_SAPLING);
                 output.accept(WhimsicalBlocks.INFECTED_LOG);
+                output.accept(WhimsicalBlocks.INFECTED_LEAVES);
+                output.accept(WhimsicalBlocks.INFECTED_VINES);
+                output.accept(WhimsicalBlocks.INFECTED_BLOSSOM);
+
                 output.accept(WhimsicalBlocks.PAXXAN_PLUSH);
                 output.accept(WhimsicalBlocks.MAINSTAGE_PLUSH);
             }).build();

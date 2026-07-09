@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "face=ceiling,facing=east": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=north": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 180,
+      "y": 180
+    },
+    "face=ceiling,facing=south": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 180
+    },
+    "face=ceiling,facing=west": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 180,
+      "y": 90
+    },
+    "face=floor,facing=east": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "y": 90
+    },
+    "face=floor,facing=north": {
+      "model": "whimsicalinnature:block/infected_blossom"
+    },
+    "face=floor,facing=south": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "y": 180
+    },
+    "face=floor,facing=west": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "y": 270
+    },
+    "face=wall,facing=east": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=north": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 90
+    },
+    "face=wall,facing=south": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=west": {
+      "model": "whimsicalinnature:block/infected_blossom",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

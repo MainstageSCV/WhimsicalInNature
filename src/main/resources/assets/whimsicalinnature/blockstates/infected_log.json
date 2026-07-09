@@ -1,16 +1,150 @@
 {
   "variants": {
-    "axis=x": {
+    "axis=x": [
+      {
       "model": "whimsicalinnature:block/infected_log",
       "x": 90,
-      "y": 90
-    },
-    "axis=y": {
-      "model": "whimsicalinnature:block/infected_log"
-    },
-    "axis=z": {
+      "y": 90,
+        "weight": 24
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 90,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "z": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "y": 270,
+        "z": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 180,
+        "z": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 90,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "z": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "y": 270,
+        "z": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 180,
+        "z": 90,
+        "weight": 1
+      }],
+    "axis=y": [{
       "model": "whimsicalinnature:block/infected_log",
-      "x": 90
-    }
+      "weight": 24
+    },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "y": 270,
+        "weight": 1
+      }],
+    "axis=z": [{
+      "model": "whimsicalinnature:block/infected_log",
+      "x": 90,
+      "weight": 24
+    },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 90,
+        "z": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 90,
+        "z": 180,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_eye",
+        "x": 90,
+        "z": 270,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 90,
+        "z": 90,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 90,
+        "z": 180,
+        "weight": 1
+      },
+      {
+        "model": "whimsicalinnature:block/infected_log_mouth",
+        "x": 90,
+        "z": 270,
+        "weight": 1
+      }]
   }
 }

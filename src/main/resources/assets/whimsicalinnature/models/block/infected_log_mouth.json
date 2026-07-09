@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "whimsicalinnature:block/infected_log_end",
+    "up": "whimsicalinnature:block/infected_log_end",
+    "north": "whimsicalinnature:block/infected_log_side_mouth",
+    "south": "whimsicalinnature:block/infected_log_side",
+    "west": "whimsicalinnature:block/infected_log_side",
+    "east": "whimsicalinnature:block/infected_log_side"
+  }
+}

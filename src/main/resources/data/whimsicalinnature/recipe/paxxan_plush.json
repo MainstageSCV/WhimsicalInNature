@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "plushies",
+  "key": {
+    "g": "minecraft:gold_block",
+    "w": "minecraft:green_wool"
+  },
+  "pattern": [
+    "www",
+    "wgw",
+    "www"
+  ],
+  "result": {
+    "id": "whimsicalinnature:paxxan_plush"
+  }
+}

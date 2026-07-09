@@ -17,8 +17,7 @@ public class WhimsicalModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {
-        blockStateModelGenerator.createTrivialBlock(WhimsicalBlocks.INFECTED_LOG, TexturedModel.COLUMN);
-        blockStateModelGenerator.createTrivialBlock(WhimsicalBlocks.INFECTED_LEAVES, TexturedModel.LEAVES);
+        blockStateModelGenerator.createCrossBlock(WhimsicalBlocks.INFECTED_SAPLING, BlockModelGenerators.PlantType.NOT_TINTED);
     }
 
     @Override
