@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.registry.FuelValueEvents;
 import net.mainstage.whimsicalinnature.block.WhimsicalBlocks;
+import net.mainstage.whimsicalinnature.entity.index.WhimsicalEntities;
 import net.mainstage.whimsicalinnature.features.WhimsicalWorldPlacedFeatures;
 import net.mainstage.whimsicalinnature.item.WhimsicalItems;
 import net.mainstage.whimsicalinnature.particle.WhimsicalParticles;
@@ -32,6 +33,10 @@ public class WhimsicalInNature implements ModInitializer {
 		WhimsicalSounds.registerModSounds();
 		WhimsicalParticles.registerModParticles();
 		WhimsicalTreeDecoratorType.registerTreeDecoratorTypes();
+
+		WhimsicalEntities.registerModEntityTypes();
+		WhimsicalEntities.registerAttributes();
+
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, WhimsicalItems.WHIMSICAL_CREATIVE_TAB_KEY, WhimsicalItems.WHIMSICAL_CREATIVE_TAB);
 		FuelValueEvents.BUILD.register((builder, context) -> {
 		});
